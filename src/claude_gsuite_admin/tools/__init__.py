@@ -11,6 +11,7 @@ from . import security
 from . import apps
 from . import gmail
 from . import calendar
+from . import licenses
 
 __all__ = [
     "users",
@@ -22,5 +23,6 @@ __all__ = [
     "security",
     "apps",
     "gmail",
-    "calendar"
+    "calendar",
+    "licenses",
 ]

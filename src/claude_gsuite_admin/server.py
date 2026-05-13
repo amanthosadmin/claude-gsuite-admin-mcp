@@ -29,6 +29,7 @@ from .tools.domains import DOMAIN_HANDLERS
 from .tools.gmail import GMAIL_HANDLERS
 from .tools.calendar import CALENDAR_HANDLERS
 from .tools.apps import APP_HANDLERS
+from .tools.licenses import LICENSE_HANDLERS
 
 # Setup logging
 logging.basicConfig(
@@ -99,6 +100,10 @@ def _initialize_handlers():
 
     # Register Apps handlers
     for handler in APP_HANDLERS:
+        add_tool_handler(handler)
+
+    # Register License handlers
+    for handler in LICENSE_HANDLERS:
         add_tool_handler(handler)
 
     logger.info(f"Initialized {len(tool_handlers)} tool handlers")
