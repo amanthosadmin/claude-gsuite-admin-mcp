@@ -54,6 +54,9 @@ ADMIN_SCOPES = [
     # Role Management
     "https://www.googleapis.com/auth/admin.directory.rolemanagement",
 
+    # License Management (Enterprise License Manager API)
+    "https://www.googleapis.com/auth/apps.licensing",
+
     # Gmail & Calendar (compatibility with existing tools)
     "https://mail.google.com/",
     "https://www.googleapis.com/auth/calendar",
